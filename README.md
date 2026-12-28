@@ -34,15 +34,8 @@ The scenarios include:
 # Citations
 
 If you use this repository, please cite the relevant papers:
-- **Towards Explainable Goal Recognition Using Weight of Evidence (WoE): A Human-Centered Approach**
-  A. Alshehri, A. Abdulrahman, H. Alamri, T. Miller, M. Vered
-  *Journal of Artificial Intelligence Research*, 82, 2535–2594.
+Towards Explainable Goal Recognition Using Weight of Evidence (WoE): A Human-Centered Approach A. Alshehri, A. Abdulrahman, H. Alamri, T. Miller, M. Vered Journal of Artificial Intelligence Research, 82, 2535–2594.
 
-- **Explainable Goal Recognition: A Framework Based on Weight of Evidence**
-  Abeer Alshehri, Tim Miller, Mor Vered
-  *Proceedings of the International Conference on Automated Planning and Scheduling (ICAPS)*, Volume 33, 2023, pp. 7–16.
-  [Paper](https://ojs.aaai.org/index.php/ICAPS/article/view/27173)
+Explainable Goal Recognition: A Framework Based on Weight of Evidence Abeer Alshehri, Tim Miller, Mor Vered Proceedings of the International Conference on Automated Planning and Scheduling (ICAPS), Volume 33, 2023, pp. 7–16. 
 
-- **Explainable Goal Recognition Using Weight of Evidence: A Human-Centered Approach**
-  A. Alshehri, T. Miller, M. Vered, H. Alamri
-  *IJCAI-PRICAI Workshop on Explainable Artificial Intelligence (XAI)*, 2020.
+Explainable Goal Recognition Using Weight of Evidence: A Human-Centered Approach A. Alshehri, T. Miller, M. Vered, H. Alamri IJCAI-PRICAI Workshop on Explainable Artificial Intelligence (XAI), 2020.
