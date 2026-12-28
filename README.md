@@ -29,7 +29,7 @@ The scenarios include:
 1. Install a PDDL planner (e.g., Fast Downward, Metric-FF, etc.).
 2. Select a domain and scenario from the repository.
 3. Run the goal recognition model, which uses the PDDL planner to process the given domain, candidate goals, and observed actions.
-4. Determine and interpret the player's likely ultimate goal based on the observed actions.
+4. the model will determine and interpret the player's likely ultimate goal based on the observed actions.
 
 # Citations
 
